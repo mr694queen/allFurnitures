@@ -11,7 +11,7 @@ class FaqController extends Controller
     public function index()
     {
         $faqs = Faq::ordered()->get();
-        return view('faqs.index', compact('faqs'));
+        return view('admin.faqs.index', compact('faqs'));
     }
 
     public function create()

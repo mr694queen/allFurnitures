@@ -11,7 +11,7 @@ class SocialLinkController extends Controller
     public function index()
     {
         $links = SocialLink::ordered()->get();
-        return view('social-links.index', compact('links'));
+        return view('admin.social-links.index', compact('links'));
     }
 
     public function create()

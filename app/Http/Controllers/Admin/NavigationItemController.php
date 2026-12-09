@@ -11,7 +11,7 @@ class NavigationItemController extends Controller
     public function index()
     {
         $items = NavigationItem::ordered()->get();
-        return view('navigation.index', compact('items'));
+        return view('admin.navigation.index', compact('items'));
     }
 
     public function create()

@@ -11,7 +11,7 @@ class OrderingStepController extends Controller
     public function index()
     {
         $steps = OrderingStep::ordered()->get();
-        return view('ordering-steps.index', compact('steps'));
+        return view('admin.ordering-steps.index', compact('steps'));
     }
 
     public function create()
