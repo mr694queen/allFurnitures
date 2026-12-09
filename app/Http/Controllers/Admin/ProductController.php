@@ -33,7 +33,7 @@ class ProductController extends Controller
         $products   = $query->paginate(15)->withQueryString();
         $categories = Category::active()->ordered()->get();
 
-        return view('admin.products.index', compact('products', 'categories'));
+        return view('products.index', compact('products', 'categories'));
     }
 
     public function create()

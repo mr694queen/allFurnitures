@@ -12,7 +12,7 @@ class TestimonialController extends Controller
     public function index()
     {
         $testimonials = Testimonial::ordered()->get();
-        return view('admin.testimonials.index', compact('testimonials'));
+        return view('testimonials.index', compact('testimonials'));
     }
 
     public function create()

@@ -11,7 +11,7 @@ class CompanyFeatureController extends Controller
     public function index()
     {
         $features = CompanyFeature::ordered()->get();
-        return view('admin.company-features.index', compact('features'));
+        return view('company-features.index', compact('features'));
     }
 
     public function create()
